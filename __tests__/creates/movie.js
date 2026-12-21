@@ -21,6 +21,7 @@ describe('search', () => {
         expect(result.poster_path).toBeTruthy()
         expect(result.poster_path.startsWith('/')).toBeTruthy()
         expect(result.poster_path.endsWith('.jpg')).toBeTruthy()
+        expect(result.imdbId).toBe("tt1825683")
       }
     )
   })

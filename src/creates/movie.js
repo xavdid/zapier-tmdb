@@ -49,7 +49,8 @@ module.exports = {
             title: movieInfo.title,
             poster_url: `${constants.IMAGE_ROOT}${movieInfo.poster_path}`,
             release_date: movieInfo.release_date,
-            poster_path: movieInfo.poster_path
+            poster_path: movieInfo.poster_path,
+            imdbId: movieInfo.imdb_id
           }
         })
     },
